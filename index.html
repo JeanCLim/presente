@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ray</title>
+    <!-- SEO tags -->
+    <meta name="description" content="Uma relíquia especial para Ray.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fundo Colagem Romântica -->
+    <div class="background-collage">
+        <!-- Lado Esquerdo -->
+        <div class="floating-img img-left-1" style="background-image: url('assets/photo5.png');"></div>
+        <div class="floating-img img-left-2" style="background-image: url('assets/media__1781276590600.jpg');"></div>
+        <div class="floating-img img-left-3" style="background-image: url('assets/photo3.png');"></div>
+        <div class="floating-img img-left-4" style="background-image: url('assets/media__1781276590706.jpg');"></div>
+
+        <!-- Lado Direito -->
+        <div class="floating-img img-right-1" style="background-image: url('assets/photo6.png');"></div>
+        <div class="floating-img img-right-2" style="background-image: url('assets/media__1781276590792.jpg');"></div>
+        <div class="floating-img img-right-3" style="background-image: url('assets/photo1.png');"></div>
+        <div class="floating-img img-right-4" style="background-image: url('assets/media__1781276590904.jpg');"></div>
+        <div class="floating-img img-right-5" style="background-image: url('assets/photo4.png');"></div>
+    </div>
+
+    <div id="app">
+        <!-- Tela Inicial: Caixa de Relíquias -->
+        <div id="intro-screen" class="screen active">
+            <div class="envelope-container" id="open-btn">
+                <svg viewBox="0 0 100 100" class="envelope-svg">
+                    <!-- Base do Envelope -->
+                    <rect x="10" y="30" width="80" height="50" rx="4" fill="#0d0d0d" stroke="url(#neon-grad)" stroke-width="2" />
+                    <!-- Abas -->
+                    <path class="flap-bottom" d="M10 80 L50 50 L90 80" fill="none" stroke="url(#neon-grad)" stroke-width="1.5" />
+                    <path class="flap-top" d="M10 30 L50 60 L90 30" fill="#111" stroke="url(#neon-grad)" stroke-width="2" />
+                    <defs>
+                        <linearGradient id="neon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00f2fe" />
+                            <stop offset="100%" stop-color="#fe0979" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Selo de coração -->
+                    <path class="heart-seal" d="M50 63 C50 63 46 59 46 56 C46 54 48 52 50 54 C52 52 54 54 54 56 C54 59 50 63 50 63 Z" fill="#fe0979"/>
+                </svg>
+                <p class="pulse-text">Clique para abrir a relíquia</p>
+            </div>
+        </div>
+
+        <!-- Tela do Cartão -->
+        <div id="card-screen" class="screen" style="display: none;">
+            <div class="card">
+                <div class="card-content">
+                    <h1 class="card-title">Para Ray: O Raio de Sol que Ilumina Minha Vida.</h1>
+                    
+                    <!-- Placeholder 1: Foto Grande de Casal -->
+                    <div class="hero-photo-wrapper">
+                        <!-- INSIRA O LINK DA IMAGEM AQUI -->
+                        <img src="assets/media__1781276590447.jpg" alt="Ray e Eu - Destaque" style="object-position: center 30%;">
+                    </div>
+                    
+                    <div class="card-body" style="text-align: center; font-size: 1.4rem; padding: 2rem 0;">
+                        <p>Meu amado Ray,</p>
+                        <br>
+                        <p>Infelizmente eu não sou bom com textos, então meu presente por agora vai ser isso. Logo irei lhe dar tudo que deseja, mas no momento, esse é o meu presente.</p>
+                    </div>
+
+                    <!-- Placeholders 2, 3, 4, 5: Grid Minimalista -->
+                    <div class="photo-grid">
+                        <!-- INSIRA O LINK DAS IMAGENS AQUI -->
+                        <div class="photo-wrapper"><img src="assets/media__1781276590600.jpg" alt="Memória Especial 1" style="object-position: center 30%;"></div>
+                        <div class="photo-wrapper"><img src="assets/media__1781276590706.jpg" alt="Memória Especial 2" style="object-position: center 60%;"></div>
+                        <div class="photo-wrapper"><img src="assets/media__1781276590792.jpg" alt="Memória Especial 3" style="object-position: center 30%;"></div>
+                        <div class="photo-wrapper"><img src="assets/media__1781276590904.jpg" alt="Memória Especial 4" style="object-position: center 90%;"></div>
+                    </div>
+
+
+
+                    <div class="card-footer">
+                        <span>Com todo meu amor, 12 de Junho | Nosso Dia.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Container para a animação de rosas flutuantes -->
+    <div id="floating-elements-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
